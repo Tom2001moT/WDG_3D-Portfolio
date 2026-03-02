@@ -14,7 +14,7 @@ export function Navbar() {
             {/* Logo Section */}
             <div className="md:absolute md:left-8 pointer-events-auto flex items-center justify-center">
                 <img
-                    src="/logo.png"
+                    src="/WDG_3D-Portfolio/logo.png"
                     alt="Logo"
                     className="h-10 w-10 md:h-12 md:w-12 object-contain drop-shadow-[0_0_10px_rgba(6,182,212,0.8)] filter brightness-110"
                 />
